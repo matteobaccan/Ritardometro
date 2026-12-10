@@ -24,7 +24,7 @@ image = { version = "0.25", default-features = false, features = ["png"] }
 # schermata su Windows e macOS. Su Linux `xcap` pretende libpipewire-0.3 a build
 # time, quindi lì resta fuori e il rilevamento non è disponibile.
 [target.'cfg(any(windows, target_os = "macos"))'.dependencies]
-xcap = "0.9"
+xcap = "0.10"
 
 # L'OCR integrato è solo su Windows (Windows.Media.Ocr)
 [target.'cfg(windows)'.dependencies]
