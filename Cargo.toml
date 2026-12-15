@@ -9,7 +9,7 @@ readme = "README.md"
 
 [dependencies]
 # Renderer glow (OpenGL): è il più affidabile per le finestre trasparenti su Windows
-eframe = { version = "0.37", default-features = false, features = [
+eframe = { version = "0.38", default-features = false, features = [
     "glow",
     "default_fonts",
     "x11",
